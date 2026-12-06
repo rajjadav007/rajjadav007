@@ -120,16 +120,18 @@
 
 <!-- ================= GITHUB ACTIVITY STREAK ================= -->
 
-<h3 align="center">🔥 GitHub Activity Streak</h3>
 
+
+<h3 align="center">🔥 GitHub Activity Streak</h3>
 
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com/?user=rajjadav007&theme=dark&hide_border=true&background=1B1B27&ring=6EA8FE&fire=6EA8FE&currStreakNum=C084FC&sideNums=6EA8FE&currStreakLabel=C084FC&sideLabels=6EA8FE&dates=2DD4BF&timezone=Asia%2FKolkata&hide_total_contributions=true"
+    src="https://streak-stats.demolab.com/?user=rajjadav007&theme=dark&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=3FB950&sideLabels=8B949E&dates=8B949E&timezone=Asia%2FKolkata"
     width="75%"
     alt="GitHub Activity Streak"
   />
 </p>
+
 
 
 
